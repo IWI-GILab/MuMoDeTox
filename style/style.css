@@ -1,0 +1,53 @@
+/* style.css */
+.main > div {
+    display: flex;
+    justify-content: center;
+}
+.block-container {
+    width: 80%;
+    margin: 50 auto;
+}
+
+.container {
+    position: relative;
+    display: inline-block;
+}
+
+.icon {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    transform: translate(-50%, -50%);
+    transition: transform 0.2s ease, scale 0.2s ease;
+}
+.icon:hover {
+    z-index: 10;
+    transform: translate(-50%, -50%) scale(1.5);
+}
+.icon:hover::after {
+    content: attr(data-label);
+    position: absolute;
+    top: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #222;
+    color: white;
+    padding: 2px 6px;
+    font-size: 12px;
+    border-radius: 4px;
+    white-space: nowrap;
+}
+
+.icon.blue-team {
+    border: 3px solid #00b2f8;
+    border-radius: 9999px;
+}
+.icon.red-team {
+    border: 3px solid #922b32;
+    border-radius: 9999px;
+}
+
+.event_log_highlight {
+    background-color: #757575;
+    font-weight: bold;
+}

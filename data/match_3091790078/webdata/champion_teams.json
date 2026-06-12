@@ -1,0 +1,42 @@
+[
+  {
+    "champion": "Aatrox",
+    "team": "blue"
+  },
+  {
+    "champion": "Zed",
+    "team": "blue"
+  },
+  {
+    "champion": "Ahri",
+    "team": "blue"
+  },
+  {
+    "champion": "Kai'Sa",
+    "team": "blue"
+  },
+  {
+    "champion": "Poppy",
+    "team": "blue"
+  },
+  {
+    "champion": "Nidalee",
+    "team": "red"
+  },
+  {
+    "champion": "Kha'Zix",
+    "team": "red"
+  },
+  {
+    "champion": "Viktor",
+    "team": "red"
+  },
+  {
+    "champion": "Miss Fortune",
+    "team": "red"
+  },
+  {
+    "champion": "Pantheon",
+    "team": "red"
+  }
+]

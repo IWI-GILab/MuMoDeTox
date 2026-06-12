@@ -5,3 +5,43 @@ Digital gaming is now an everyday activity and is recognized as a cultural asset
 IWIers involved: Elena Gavagnin (elena.gavagnin@zhaw.ch), Benjamin Kühnis (benjamin.kuehnis@zhaw.ch), Jasmin Heierli (jasmin.heierli@zhaw.ch)
 
 External Collaborators: Hiloko Kato (UZH), Johanna Pirker (TU Graz)
+
+## Data visualization demo
+
+[Data visualization demo](https://badeeperleague-mtwk79kbt6i2mbcrt9ywbt.streamlit.app/)
+
+
+## Installation
+
+### Prerequisites
+- Python 3.8+
+- [uv](https://docs.astral.sh/uv/getting-started/) package manager
+
+### Setup
+1. Clone the repository
+2. Install dependencies:
+```bash
+uv sync
+```
+
+## Start
+Run the viewer app:
+```bash
+uv run streamlit run viewer.py
+```
+
+**Note:** The app expects match data directories named `match_<id>` in the `data/` folder with the following structure:
+```
+data/
+├── match_001/
+│   ├── results.json
+│   ├── webdata/
+│   │   ├── player_item_build.csv
+│   │   ├── gold_difference_timeline.csv
+│   │   └── champion_teams.json
+│   ├── chat_text/
+│   │   └── <chat_files.txt>
+│   └── minimap_position/
+└── match_002/
+    └── ...
+```

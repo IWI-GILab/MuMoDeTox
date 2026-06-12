@@ -1,0 +1,42 @@
+[
+  {
+    "champion": "Kled",
+    "team": "blue"
+  },
+  {
+    "champion": "Viego",
+    "team": "blue"
+  },
+  {
+    "champion": "Sylas",
+    "team": "blue"
+  },
+  {
+    "champion": "Ziggs",
+    "team": "blue"
+  },
+  {
+    "champion": "Rell",
+    "team": "blue"
+  },
+  {
+    "champion": "Kennen",
+    "team": "red"
+  },
+  {
+    "champion": "Hecarim",
+    "team": "red"
+  },
+  {
+    "champion": "Akali",
+    "team": "red"
+  },
+  {
+    "champion": "Jhin",
+    "team": "red"
+  },
+  {
+    "champion": "Janna",
+    "team": "red"
+  }
+]
